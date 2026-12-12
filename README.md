@@ -15,9 +15,9 @@ make -C preprocessing sim   # Icarus Verilog >= 11
 make -C classifier sim      # Verilator >= 5
 ```
 
-## Not included
+## Dataset and C code
 
-Anything not in this repository is available on request from adrian@literal-labs.ai.
+The dataset and the C code are available on request from adrian@literal-labs.ai.
 
 ## Data
 
