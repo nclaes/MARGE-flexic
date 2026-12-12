@@ -41,40 +41,6 @@ The same sources give two builds, selected by `params.vh`:
   2 s after reset. It uses only additions, subtractions, shifts and comparisons; its few products are by
   small constants (shift-and-add), so there are **no multipliers**.
 
-## Synthesis
-
-- Top `preproc_top`; sources in `rtl/`; include path `params/<build>`.
-- One clock (`clk`, 200 kHz in the paper's flow); synchronous active-low `rst_n`. No memories, macros, latches
-  or `initial` blocks: plain standard cells only.
-- Detector build: the detector's registers load once per sample, 16 clocks after `sample_en`, so the paths
-  among them are multicycle: `set_multicycle_path -setup 16 -hold 15`.
-
-Flip-flops (counted from the RTL):
-
-| Block | annotation | detector |
-|---|---|---|
-| ring buffer (samples + write pointer) | 256 + 7 | 256 + 7 |
-| window capture | 32 | 33 |
-| FlexIC interface | 24 | 24 |
-| R-peak detector | – | 274 |
-| **total** | **319** | **594** |
-
-Both builds also have 3 11-bit comparators in the quantiser. The detector's flip-flops by register:
-
-| Detector register | Flip-flops |
-|---|---|
-| MA delay line | 88 |
-| difference delay line | 28 |
-| MA sum | 14 |
-| envelope | 14 |
-| baseline integrator | 22 |
-| peak level + search max | 28 |
-| fiducial peak-hold + age | 21 |
-| state counter | 10 |
-| RR average + since-counter | 22 |
-| state + have_beat | 3 |
-| multicycle control | 24 |
-
 ## Simulation
 
 ```sh
