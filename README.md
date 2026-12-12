@@ -17,13 +17,11 @@ make -C classifier sim      # Verilator >= 5
 
 ## Not included
 
-- The ModelMill platform and the C code of the trained models (Literal Labs, available on request).
-- Synthesis and implementation scripts and PDK files.
-- The MIT-BIH records: see [PhysioNet](https://physionet.org/content/mitdb/).
+Anything not in this repository is available on request from adrian@literal-labs.ai.
 
 ## Data
 
-The test vectors are derived from the MIT-BIH Arrhythmia Database. Please cite it as PhysioNet requests.
+The test vectors are derived from the MIT-BIH Arrhythmia Database. Please cite it as [PhysioNet](https://physionet.org/content/mitdb/) requests.
 
 ## Licence
 
