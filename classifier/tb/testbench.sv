@@ -20,14 +20,14 @@ module tm_tb();
    
 // Clock generation: 200 kHz = 5000 ns period
 initial begin :gen_clk
-    #0 clk =0;
+    clk = 0;
     forever begin   #2500 clk = ~clk;
     end
 end
     
 initial begin :gen_reset
-    #0 rst =1;
-    #0 start =1'b0; 
+    rst = 1;
+    start = 1'b0; 
     #20000 rst = 0;  // Release reset after   
 end
   

@@ -24,7 +24,7 @@
 //
 // Arithmetic: adds, subtracts, shifts and compares; the products by
 // TH_NUM / REJ_EARLY / REJ_WEAK are by small constants (shift-add). Every
-// register width is a parameter (derived in config.py) chosen so that no
+// register width is a parameter chosen so that no
 // value wraps; `since` saturates at 2^RR_BITS-1 and `age` at AGE_SAT.
 // Reset: synchronous, active-low rst_n; every register including the delay
 // lines returns to zero (RR average to RR_INIT), a pending update is dropped

@@ -36,5 +36,5 @@ module packetiser #(
         end
     endgenerate
 
-    assign elem_data = oh_in;             // R*N_BINS == PIN_WIDTH (checked in config)
+    assign elem_data = oh_in;             // R*N_BINS == PIN_WIDTH
 endmodule
