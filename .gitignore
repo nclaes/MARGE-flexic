@@ -3,3 +3,4 @@
 *.fst
 sim.log
 obj_dir/
+.DS_Store
