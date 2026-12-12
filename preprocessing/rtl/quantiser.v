@@ -6,7 +6,6 @@
 //                       written through cfg_we/cfg_idx/cfg_data.
 // quantiser:            bin = number of thresholds t_k with sample >= t_k
 //                       (COMPARE_GT = 1: sample > t_k). Purely combinational.
-// Golden model: python/flexpre/emulators/quantiser.py
 // Reset: synchronous, active-low rst_n (project convention).
 // Verilog-2005.
 // ---------------------------------------------------------------------------

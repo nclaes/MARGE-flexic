@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// flexic_if.v -- all FlexIC control signalling (docs/flexic_interface.md).
+// flexic_if.v -- all FlexIC control signalling.
 //
 // States RST -> IDLE -> SEND -> WAIT -> DRAIN -> RST.
 //   RST   flexic_rst_n = 0 for RST_CYCLES cycles (also right after rst_n).
@@ -12,7 +12,6 @@
 // All outputs are registered. FlexIC pins: din, start, flexic_rst_n (out);
 // finish, result (in). The FlexIC has no ready/valid input, so the element
 // stream must have no gaps once started (window_capture guarantees it).
-// Golden model: python/flexpre/emulators/flexic_if.py
 // Reset: synchronous, active-low rst_n. Verilog-2005.
 // ---------------------------------------------------------------------------
 module flexic_if #(

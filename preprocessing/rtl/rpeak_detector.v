@@ -1,8 +1,7 @@
 // ---------------------------------------------------------------------------
-// rpeak_detector.v -- multiplier-free R-peak detector (version 2, multicycle).
+// rpeak_detector.v -- multiplier-free R-peak detector (multicycle).
 //
-// Golden model: python/flexpre/emulators/rpeak_detector.py (RPeakDetector),
-// bit-exact per sample. Each sample advances every stage by one sample:
+// Each sample advances every stage by one sample:
 //
 //   sample ─► >>IN_SHIFT ─► MA sum (MA_LEN taps) ─► |y[n]-y[n-DIFF_LAG]| ─► envelope ─► f
 //                              │                                                       │

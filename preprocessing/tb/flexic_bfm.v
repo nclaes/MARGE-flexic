@@ -1,6 +1,5 @@
 // flexic_bfm.v -- TESTBENCH ONLY: behavioural stand-in for the CTM FlexIC
-// (docs/flexic_interface.md). Mirrors python/flexpre/emulators/flexic_model.py
-// FlexicChip exactly. Cycle 0 = element 0 on din with start. Captures 56
+// (pin timing only). Cycle 0 = element 0 on din with start. Captures 56
 // elements, raises hcb_done (cycle N_ELEMS+1) and adder_en (N_ELEMS+2), holds
 // finish = 1 in cycles [DECISION, DECISION+HOLD-1]; result = parity of the 448
 // received bits (PLACEHOLDER: we have no Design 1 model). Quiet until rst_n.

@@ -1,7 +1,6 @@
 // ---------------------------------------------------------------------------
 // onehot.v -- bin index -> N_BINS-bit one-hot word; all zero when !valid
 // (padding samples beyond the window). Combinational.
-// Golden model: python/flexpre/emulators/onehot.py
 // Verilog-2005.
 // ---------------------------------------------------------------------------
 module onehot #(

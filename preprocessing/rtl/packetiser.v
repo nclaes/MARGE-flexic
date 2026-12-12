@@ -7,8 +7,7 @@
 // element e = vector bits [e*PIN_WIDTH +: PIN_WIDTH]; din[k] = bit 8e+k).
 // Samples with s >= WIN_N are padding: svalid = 0 makes their one-hot zero.
 // Implements FEATURE_ORDER = sample_major, BIT_ORDER = lsb_first,
-// PAD_POS = high (other values are rejected when params.vh is generated).
-// Golden model: python/flexpre/emulators/packetiser.py
+// PAD_POS = high.
 // Verilog-2005.
 // ---------------------------------------------------------------------------
 module packetiser #(

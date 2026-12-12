@@ -1,4 +1,4 @@
-// GENERATED from design1.yaml by flexpre.config -- do not edit.
+// Preprocessing parameters, annotation build.
 `ifndef FLEXPRE_PARAMS_VH
 `define FLEXPRE_PARAMS_VH
 `define FP_SAMPLE_BITS 11

@@ -6,7 +6,6 @@
 // (DEPTH is a power of two). The storage array has no reset and no initial
 // contents: window_capture never reads an entry before it has been written
 // (its fill counter guarantees PRE + TRIGGER_LATENCY samples of history).
-// Golden model: python/flexpre/emulators/ring_buffer.py
 // Reset: synchronous, active-low rst_n (pointer only). Verilog-2005.
 // ---------------------------------------------------------------------------
 module ring_buffer #(

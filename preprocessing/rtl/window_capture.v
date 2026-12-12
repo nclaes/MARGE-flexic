@@ -6,7 +6,7 @@
 //   sample being written now (address wp) is trig_d samples after an R peak.
 //   TRIG_LAG = 1 (multicycle detector): trig is a one-clock strobe that comes
 //   after the sample it refers to has been written, so that sample is at
-//   wp - 1. In both cases (version 2: trig_d = TRIGGER_LATENCY for
+//   wp - 1. In both cases (trig_d = TRIGGER_LATENCY for
 //   annotations, the detector's offset otherwise) the R-peak address
 //   wp - trig_d - TRIG_LAG is pushed into a TRIG_QUEUE-deep FIFO if
 //   fill >= PRE + trig_d + TRIG_LAG (the window's first sample exists);
@@ -17,7 +17,6 @@
 // * start = !active & complete & ready. Then for N_ELEMS cycles active = 1,
 //   elem_idx = 0..N_ELEMS-1; the head is popped on the last element.
 // * win_base = h + BASE_OFF (= address of window sample 0 = h - PRE).
-// Golden model: python/flexpre/emulators/window_capture.py (WindowCapture)
 // Reset: synchronous, active-low rst_n. Verilog-2005.
 // ---------------------------------------------------------------------------
 module window_capture #(

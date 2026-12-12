@@ -8,16 +8,15 @@
 //                 ▲                                   │ element
 //                 └──────────── ready ─── flexic_if ◄─┘ ─► din/start/flexic_rst_n
 //
-// All parameters come from params.vh, generated from config/*.yaml
-// (make params). Single clock; sample_en is a strobe at the sample rate;
-// trig is qualified by sample_en. Version 2: with TRIGGER_SOURCE = detector
+// All parameters come from params.vh (params/<build>/).
+// Single clock; sample_en is a strobe at the sample rate;
+// trig is qualified by sample_en. With TRIGGER_SOURCE = detector
 // (FP_TRIG_DETECTOR = 1) the on-chip rpeak_detector drives the trigger and
 // its fiducial offset, and the trig pin is ignored; the detector updates
 // FP_DET_LAT clocks after each sample (multicycle) and its trigger reaches
 // window_capture one sample late (FP_TRIG_LAG = 1). With annotations the
-// trig pin is used with the constant offset TRIGGER_LATENCY, exactly as in
-// version 1. Reset: synchronous, active-low rst_n.
-// Golden model: python/flexpre/emulators/system.py (simulate).
+// trig pin is used with the constant offset TRIGGER_LATENCY.
+// Reset: synchronous, active-low rst_n.
 // Verilog-2005.
 // ---------------------------------------------------------------------------
 `include "params.vh"
